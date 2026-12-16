@@ -10,6 +10,7 @@ On the CyberNest team, I worked on sensor deployment for endpoint and network de
 
 | Project | What to explore |
 | --- | --- |
+| [AI Security GRC Platform](https://github.com/ahmedtalaat1817/AI-Security-GRC-Platform) | Collaborative security policy automation, quantitative risk assessment, ISO 27001 / NIST CSF / PDPL mapping, and 47 passing automated tests. |
 | [Linux Monitoring System](https://github.com/ahmedtalaat1817/Linux_Monitoring_System) | Bash scripts that check for failed SSH logins, file changes, and service outages. |
 | [Quickbite](https://github.com/ahmedtalaat1817/Quickbite_Secure-Food-Delivery-Platform-Web-Security-Project) | How a food delivery app handles access for different user roles, with API and security documentation. |
 | [Network Operation](https://github.com/ahmedtalaat1817/Network_operation) | A Cisco Packet Tracer network with VLANs and dynamic routing, plus a report on preventing switching loops. |
